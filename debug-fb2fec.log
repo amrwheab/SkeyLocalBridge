@@ -1,0 +1,2 @@
+﻿{"data":{"csprojBytes":614},"hypothesisId":"H1","message":"csproj restored valid Project root XML","runId":"post-fix","sessionId":"fb2fec","timestamp":1775386478397,"location":"SaaSLocalBridge.csproj"}
+{"data":{"exitCode":0},"hypothesisId":"H2","message":"solution builds after PrintService restored","runId":"post-fix","sessionId":"fb2fec","timestamp":1775386478498,"location":"dotnet build"}

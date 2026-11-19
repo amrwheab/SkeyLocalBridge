@@ -1,0 +1,62 @@
+### SaaS Local Bridge — sample requests (VS Code REST Client / JetBrains HTTP)
+### Base URL and API key must match appsettings.json (Bridge section).
+
+@base = http://127.0.0.1:5005
+@key = local-dev-key-change-me
+
+### Service info
+GET {{base}}/
+X-API-Key: {{key}}
+
+### List installed printers
+GET {{base}}/printers
+X-API-Key: {{key}}
+
+### Print report (templates live under StaticFiles/Reports — .mrt name with or without extension)
+POST {{base}}/print
+Content-Type: application/json
+X-API-Key: {{key}}
+
+{
+  "printerName": "Microsoft Print to PDF",
+  "reportName": "YourTemplate",
+  "data": {
+    "Title": "Hello",
+    "Items": [{ "Name": "A", "Qty": 1 }]
+  },
+  "printType": "Print"
+}
+
+### Export PDF (saved under StaticFiles/Generated)
+POST {{base}}/print
+Content-Type: application/json
+X-API-Key: {{key}}
+
+{
+  "printerName": "",
+  "reportName": "YourTemplate",
+  "data": { "Title": "PDF demo" },
+  "printType": "Pdf"
+}
+
+### Payment — Fawry (simulated local device)
+POST {{base}}/payment
+Content-Type: application/json
+X-API-Key: {{key}}
+
+{
+  "provider": "fawry",
+  "amount": 100,
+  "metadata": { "orderId": "ORD-1" }
+}
+
+### Payment — mock provider
+POST {{base}}/payment
+Content-Type: application/json
+X-API-Key: {{key}}
+
+{
+  "provider": "mock",
+  "amount": 50.5,
+  "metadata": {}
+}

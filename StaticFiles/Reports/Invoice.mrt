@@ -1,0 +1,557 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <CalculationMode>Interpretation</CalculationMode>
+  <ConvertNulls>False</ConvertNulls>
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="3">
+      <Invoice Ref="2" type="Stimulsoft.Report.Dictionary.StiBusinessObjectSource" isKey="true">
+        <Alias>Invoice</Alias>
+        <Columns isList="true" count="8">
+          <value>InvoiceNo,System.String</value>
+          <value>InvoiceDate,System.String</value>
+          <value>CustomerName,System.String</value>
+          <value>SubTotal,System.Decimal</value>
+          <value>TaxTotal,System.Decimal</value>
+          <value>GrandTotal,System.Decimal</value>
+          <value>QrText,System.String</value>
+          <value>LogoBase64,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>8f3a1c2d4e5b6a708192a3b4c5d6e7f8</Key>
+        <Name>Invoice</Name>
+        <NameInSource>Invoice</NameInSource>
+      </Invoice>
+      <InvoiceItems Ref="3" type="Stimulsoft.Report.Dictionary.StiBusinessObjectSource" isKey="true">
+        <Alias>InvoiceItems</Alias>
+        <Columns isList="true" count="7">
+          <value>LineId,System.Int32</value>
+          <value>LineNo,System.Int32</value>
+          <value>ItemCode,System.String</value>
+          <value>ItemNameAr,System.String</value>
+          <value>Quantity,System.Decimal</value>
+          <value>UnitPrice,System.Decimal</value>
+          <value>NetAmount,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>9e4b2d3c5f6a7b8091a2b3c4d5e6f708</Key>
+        <Name>InvoiceItems</Name>
+        <NameInSource>InvoiceItems</NameInSource>
+      </InvoiceItems>
+      <InvoiceItemOptions Ref="4" type="Stimulsoft.Report.Dictionary.StiBusinessObjectSource" isKey="true">
+        <Alias>InvoiceItemOptions</Alias>
+        <Columns isList="true" count="4">
+          <value>LineId,System.Int32</value>
+          <value>OptionGroupNameAr,System.String</value>
+          <value>OptionNameAr,System.String</value>
+          <value>PriceImpact,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>a1f5c3e4d6b7a8092b3c4d5e6f708192</Key>
+        <Name>InvoiceItemOptions</Name>
+        <NameInSource>InvoiceItemOptions</NameInSource>
+      </InvoiceItemOptions>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="0" />
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>c7d8e9f0a1b2c3d4e5f6a7b8c9d0e1f2</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="5" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="6">
+        <TitleBand Ref="6" type="HeaderBand" isKey="true">
+          <Border>Bottom;[180:180:180];1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.2,7.7,0.45</ClientRectangle>
+          <Components isList="true" count="1">
+            <TextTitle Ref="7" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,7.7,0.45</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,14,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>TextTitle</Name>
+              <Page isRef="5" />
+              <Parent isRef="6" />
+              <Text>Invoice</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TextTitle>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>TitleBand</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </TitleBand>
+        <DataBandInvoice Ref="8" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,1.05,7.7,1.15</ClientRectangle>
+          <Components isList="true" count="10">
+            <TxtInvNoLbl Ref="9" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,1.8,0.28</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtInvNoLbl</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>Invoice #</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtInvNoLbl>
+            <TxtInvNo Ref="10" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.85,0,2.8,0.28</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtInvNo</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>{Invoice.InvoiceNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtInvNo>
+            <TxtDateLbl Ref="11" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.8,0,0.9,0.28</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtDateLbl</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>Date</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtDateLbl>
+            <TxtInvDate Ref="12" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.75,0,1.95,0.28</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtInvDate</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>{Invoice.InvoiceDate}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtInvDate>
+            <TxtCustLbl Ref="13" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0.35,1.8,0.28</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtCustLbl</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>Customer</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtCustLbl>
+            <TxtCustomer Ref="14" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>1.85,0.35,5.85,0.35</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtCustomer</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>{Invoice.CustomerName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </TxtCustomer>
+            <TxtSub Ref="15" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.5,0.78,3.2,0.25</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtSub</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>Sub-total: {Invoice.SubTotal}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtSub>
+            <TxtTax Ref="16" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.5,1.03,3.2,0.25</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtTax</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>Tax: {Invoice.TaxTotal}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtTax>
+            <TxtGrand Ref="17" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.5,1.28,3.2,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtGrand</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>Total: {Invoice.GrandTotal}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtGrand>
+            <TxtQr Ref="18" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0,0.78,4.2,0.55</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,7</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtQr</Name>
+              <Page isRef="5" />
+              <Parent isRef="8" />
+              <Text>{Invoice.QrText}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+            </TxtQr>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>Invoice</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DataBandInvoice</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <Sort isList="true" count="0" />
+        </DataBandInvoice>
+        <HeaderItems Ref="19" type="HeaderBand" isKey="true">
+          <Border>Bottom;[180:180:180];1;Solid;False;4;Black</Border>
+          <Brush>[245:245:245]</Brush>
+          <ClientRectangle>0,2.6,7.7,0.32</ClientRectangle>
+          <Components isList="true" count="5">
+            <HLine Ref="20" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,0.45,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>HLine</Name>
+              <Page isRef="5" />
+              <Parent isRef="19" />
+              <Text>#</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </HLine>
+            <HItem Ref="21" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.5,0,3.1,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>HItem</Name>
+              <Page isRef="5" />
+              <Parent isRef="19" />
+              <Text>Item</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </HItem>
+            <HQty Ref="22" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.65,0,0.75,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>HQty</Name>
+              <Page isRef="5" />
+              <Parent isRef="19" />
+              <Text>Qty</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </HQty>
+            <HPrice Ref="23" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.45,0,1.35,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>HPrice</Name>
+              <Page isRef="5" />
+              <Parent isRef="19" />
+              <Text>Price</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </HPrice>
+            <HNet Ref="24" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.85,0,1.85,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>HNet</Name>
+              <Page isRef="5" />
+              <Parent isRef="19" />
+              <Text>Amount</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </HNet>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>HeaderItems</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </HeaderItems>
+        <DataBandItems Ref="25" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,3.32,7.7,0.35</ClientRectangle>
+          <Components isList="true" count="5">
+            <RLine Ref="26" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,0.45,0.35</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>RLine</Name>
+              <Page isRef="5" />
+              <Parent isRef="25" />
+              <Text>{InvoiceItems.LineNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </RLine>
+            <RItem Ref="27" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.5,0,3.1,0.35</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>RItem</Name>
+              <Page isRef="5" />
+              <Parent isRef="25" />
+              <Text>{InvoiceItems.ItemNameAr} ({InvoiceItems.ItemCode})</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </RItem>
+            <RQty Ref="28" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.65,0,0.75,0.35</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>RQty</Name>
+              <Page isRef="5" />
+              <Parent isRef="25" />
+              <Text>{InvoiceItems.Quantity}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </RQty>
+            <RPrice Ref="29" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.45,0,1.35,0.35</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>RPrice</Name>
+              <Page isRef="5" />
+              <Parent isRef="25" />
+              <Text>{InvoiceItems.UnitPrice}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </RPrice>
+            <RNet Ref="30" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.85,0,1.85,0.35</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>RNet</Name>
+              <Page isRef="5" />
+              <Parent isRef="25" />
+              <Text>{InvoiceItems.NetAmount}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </RNet>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>InvoiceItems</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DataBandItems</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <Sort isList="true" count="0" />
+        </DataBandItems>
+        <HeaderOpts Ref="31" type="HeaderBand" isKey="true">
+          <Border>Bottom;[180:180:180];1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,4.07,7.7,0.3</ClientRectangle>
+          <Components isList="true" count="1">
+            <TxtOptsTitle Ref="32" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,7.7,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>TxtOptsTitle</Name>
+              <Page isRef="5" />
+              <Parent isRef="31" />
+              <Text>Options / add-ons</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </TxtOptsTitle>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>HeaderOpts</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+        </HeaderOpts>
+        <DataBandOpts Ref="33" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,4.77,7.7,0.32</ClientRectangle>
+          <Components isList="true" count="4">
+            <OLine Ref="34" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,0.45,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,7.5</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>OLine</Name>
+              <Page isRef="5" />
+              <Parent isRef="33" />
+              <Text>{InvoiceItemOptions.LineId}</Text>
+              <TextBrush>[100:100:100]</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </OLine>
+            <OGrp Ref="35" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0.5,0,2.4,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>OGrp</Name>
+              <Page isRef="5" />
+              <Parent isRef="33" />
+              <Text>{InvoiceItemOptions.OptionGroupNameAr}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </OGrp>
+            <OName Ref="36" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>2.95,0,3.5,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>OName</Name>
+              <Page isRef="5" />
+              <Parent isRef="33" />
+              <Text>{InvoiceItemOptions.OptionNameAr}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </OName>
+            <OPrice Ref="37" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6.5,0,1.2,0.32</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>OPrice</Name>
+              <Page isRef="5" />
+              <Parent isRef="33" />
+              <Text>{InvoiceItemOptions.PriceImpact}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </OPrice>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>InvoiceItemOptions</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DataBandOpts</Name>
+          <Page isRef="5" />
+          <Parent isRef="5" />
+          <Sort isList="true" count="0" />
+        </DataBandOpts>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9</Guid>
+      <Margins>0.4,0.4,0.4,0.4</Margins>
+      <Name>Page1</Name>
+      <PageHeight>11</PageHeight>
+      <PageWidth>8.5</PageWidth>
+      <PaperSize>Letter</PaperSize>
+      <Report isRef="0" />
+    </Page1>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Invoice</ReportAlias>
+  <ReportChanged>5/11/2026 11:11:33 AM</ReportChanged>
+  <ReportCreated>5/10/2026 12:00:00 PM</ReportCreated>
+  <ReportFile>D:\Work\SaaSLocalBridge\StaticFiles\Reports\Invoice.mrt</ReportFile>
+  <ReportGuid>847092e1406548a49a3a981cf298a6d6</ReportGuid>
+  <ReportName>Invoice</ReportName>
+  <ReportUnit>Inches</ReportUnit>
+  <ReportVersion>2020.2.3.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

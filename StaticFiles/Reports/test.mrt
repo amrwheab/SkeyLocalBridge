@@ -1,0 +1,242 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <CalculationMode>Interpretation</CalculationMode>
+  <ConvertNulls>False</ConvertNulls>
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="0" />
+    <DataSources isList="true" count="4">
+      <rprt_sgntr Ref="2" type="DataTableSource" isKey="true">
+        <Alias>rprt_sgntr</Alias>
+        <Columns isList="true" count="3">
+          <value>ORIGINAL,sgntr_nm,sgntr_nm,sgntr_nm,System.String,a52a774441e4411db19e5b0a8dc5b2c4</value>
+          <value>ORIGINAL,sgnr_ownr_nm,sgnr_ownr_nm,sgnr_ownr_nm,System.String,_x0034_5c8dd0731604a10ac8397aa5e2c531b</value>
+          <value>ORIGINAL,img_nm,img_nm,img_nm,System.Drawing.Image,_x0031_ccb236e47cf4bbca3b345c6a2644266</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>af80b34058dc4cc8b270c83b6e14c2d0</Key>
+        <Name>rprt_sgntr</Name>
+        <NameInSource>rprt_sgntr</NameInSource>
+      </rprt_sgntr>
+      <rprt_srch_crtr Ref="3" type="DataTableSource" isKey="true">
+        <Alias>rprt_srch_crtr</Alias>
+        <Columns isList="true" count="2">
+          <value>prmtrNm,System.String</value>
+          <value>prmtrVal,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>f31da25168f1470eb9f2e61d3229e080</Key>
+        <Name>rprt_srch_crtr</Name>
+        <NameInSource>rprt_srch_crtr</NameInSource>
+      </rprt_srch_crtr>
+      <main_data Ref="4" type="DataTableSource" isKey="true">
+        <Alias>main_data</Alias>
+        <Columns isList="true" count="12">
+          <value>ORIGINAL,dscnt_crd_no,dscnt_crd_no,dscnt_crd_no,System.Decimal,_x0036_ad974bbfa334b5fbb593f5974bb60f7</value>
+          <value>ORIGINAL,dscnt_crd_nm,dscnt_crd_nm,dscnt_crd_nm,System.String,e4aec31bd2f844b5bff6c6583b62ec86</value>
+          <value>ORIGINAL,dscnt_typ,dscnt_typ,dscnt_typ,System.Int16,_x0038_95f4cfa80a84d95804690c0c0062e12</value>
+          <value>ORIGINAL,dscnt_code,dscnt_code,dscnt_code,System.String,_x0032_19a97a3068846ffb72bffb23c6e0b0d</value>
+          <value>ORIGINAL,dscnt_val,dscnt_val,dscnt_val,System.Decimal,_x0034_b229b9972aa4c22bd40e4a431872194</value>
+          <value>ORIGINAL,cur_code,cur_code,cur_code,System.String,fdca3da310ce4f16b34e40dde9c69038</value>
+          <value>ORIGINAL,f_date_actv,f_date_actv,f_date_actv,System.DateTime,_x0037_98dd93030fc42f088f56e5e9659bdb4</value>
+          <value>ORIGINAL,t_date_actv,t_date_actv,t_date_actv,System.DateTime,_x0030_2c84aca3a3d4f7ebced49a232cbe73b</value>
+          <value>ORIGINAL,max_lmt_use,max_lmt_use,max_lmt_use,System.Decimal,_x0036_a10a6995f314323babe5cc904a070a2</value>
+          <value>ORIGINAL,sys_lvl_no,sys_lvl_no,sys_lvl_no,System.Int16,b7e9136ccc8d482597c6e30f6334623f</value>
+          <value>unt_no,System.Decimal</value>
+          <value>notes,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>4b719f1b501e498399be1297880b90c6</Key>
+        <Name>main_data</Name>
+        <NameInSource>main_data</NameInSource>
+      </main_data>
+      <data Ref="5" type="Stimulsoft.Report.Dictionary.StiBusinessObjectSource" isKey="true">
+        <Alias>data</Alias>
+        <Columns isList="true" count="2">
+          <value>customerName,System.String</value>
+          <value>total,System.Int32</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>55c261205d7d4cef9702dd1c57085889</Key>
+        <Name>data</Name>
+        <NameInSource>data</NameInSource>
+      </data>
+    </DataSources>
+    <Relations isList="true" count="0" />
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="6">
+      <value>,logo,logo,,System.Drawing.Image,,False,False,False,False,,c807c0471752414a9574ac3d97df0d69</value>
+      <value>,path,path,,System.String,,False,True,False,False,,ac04686877e04ba1af9a083249116adc</value>
+      <value>,amtsn,amtsn,,System.Int64,_x0031_,False,False,False,False,,_x0036_af5612076d942fba1ef84887268cc5a</value>
+      <value>,decmlNo,decmlNo,,System.Int32,,False,False,False,False,,_x0038_b47a6eab78246f8a018576394aa7cda</value>
+      <value>,rprtNo,rprtNo,,System.Int32,_x0031_718,False,False,False,False,,ef25c0f5d3ee42748b1c6728d19fd762</value>
+      <value>,total,total,,System.String,,False,False,False,False</value>
+    </Variables>
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>dac8fac3091c48c9adbc1e2381b1d24f</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="6" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="1">
+        <Datadata2 Ref="7" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,0.2,10.2,0.3</ClientRectangle>
+          <Components isList="true" count="3">
+            <Datadata_customerName Ref="8" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>0,0,5.1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Datadata_customerName</Name>
+              <Page isRef="6" />
+              <Parent isRef="7" />
+              <Text>{data.customerName}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </Datadata_customerName>
+            <Datadata_total Ref="9" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>5.1,0,5.1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Datadata_total</Name>
+              <Page isRef="6" />
+              <Parent isRef="7" />
+              <Text>{data.total}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <VertAlignment>Center</VertAlignment>
+            </Datadata_total>
+            <Text1 Ref="10" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>8.5,0,1,0.3</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,18</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="6" />
+              <Parent isRef="7" />
+              <Text>{data}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataSourceName>data</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>Datadata2</Name>
+          <Page isRef="6" />
+          <Parent isRef="6" />
+          <Sort isList="true" count="0" />
+        </Datadata2>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>b9aee3a78802475dbe462efdc4cdba8d</Guid>
+      <Margins>0.4,0.4,0.4,0.4</Margins>
+      <Name>Page1</Name>
+      <Orientation>Landscape</Orientation>
+      <PageHeight>8.5</PageHeight>
+      <PageWidth>11</PageWidth>
+      <PaperSize>Letter</PaperSize>
+      <Report isRef="0" />
+    </Page1>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>4/26/2026 4:02:57 PM</ReportChanged>
+  <ReportCreated>3/23/2021 1:52:14 PM</ReportCreated>
+  <ReportFile>D:\Work\SaaSLocalBridge\StaticFiles\Reports\test.mrt</ReportFile>
+  <ReportGuid>540d1f18f2d444b7ae5a326bd4153b93</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Inches</ReportUnit>
+  <ReportVersion>2020.2.3.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="3">
+    <Red_x0020_Data_x0020_Even Ref="11" type="Stimulsoft.Report.StiStyle" isKey="true">
+      <Border>All;[236:240:231];1;Solid;False;4;Black</Border>
+      <Brush>WhiteSmoke</Brush>
+      <Conditions isList="true" count="1">
+        <Item11 Ref="12" type="Stimulsoft.Report.StiStyleCondition" isKey="true">
+          <ComponentName>Data</ComponentName>
+          <Placement>DataEvenStyle</Placement>
+        </Item11>
+      </Conditions>
+      <Font>Microsoft Sans Serif,9.75</Font>
+      <HorAlignment>Center</HorAlignment>
+      <Name>Red Data Even</Name>
+      <NegativeTextBrush>Red</NegativeTextBrush>
+      <TextBrush>[43:43:43]</TextBrush>
+      <VertAlignment>Center</VertAlignment>
+    </Red_x0020_Data_x0020_Even>
+    <Blue_x0020_Steel_Header1Copy1 Ref="13" type="Stimulsoft.Report.StiStyle" isKey="true">
+      <Border>Top, Bottom;[0:0:39];2;Solid;False;4;Black;True</Border>
+      <Brush>[79:129:189]</Brush>
+      <Conditions isList="true" count="1">
+        <Item13 Ref="14" type="Stimulsoft.Report.StiStyleCondition" isKey="true">
+          <ComponentType>Text, Primitive, Image</ComponentType>
+          <OperationPlacementNestedLevel>GreaterThanOrEqualTo</OperationPlacementNestedLevel>
+          <Placement>Header</Placement>
+          <Type>ComponentType, Placement, PlacementNestedLevel</Type>
+        </Item13>
+      </Conditions>
+      <Font>Arial,9.75,Bold</Font>
+      <HorAlignment>Center</HorAlignment>
+      <Name>Blue Steel_Header1Copy1</Name>
+      <NegativeTextBrush>Red</NegativeTextBrush>
+      <TextBrush>White</TextBrush>
+      <VertAlignment>Center</VertAlignment>
+    </Blue_x0020_Steel_Header1Copy1>
+    <Style1 Ref="15" type="Stimulsoft.Report.StiStyle" isKey="true">
+      <Brush>[198:217:240]</Brush>
+      <Conditions isList="true" count="0" />
+      <Font>Arial,8</Font>
+      <Name>Style1</Name>
+      <NegativeTextBrush>Red</NegativeTextBrush>
+      <TextBrush>Black</TextBrush>
+    </Style1>
+  </Styles>
+</StiSerializer>

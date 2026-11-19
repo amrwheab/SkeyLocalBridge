@@ -1,0 +1,1 @@
+For Geidea and Alhamrani devices please use the x86 version and for Neoleap please use the x64 version

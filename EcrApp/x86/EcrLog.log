@@ -1,0 +1,57 @@
+25/05/2026 03:47:18 م ECRApp: Command line arguments: 
+25/05/2026 03:48:23 م ECRApp: Command line arguments: EcrApp.exe -amt 0.01 -counter 3 -trnsid 100001 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 03:49:34 م ECRApp: Command line arguments: 
+25/05/2026 03:49:47 م ECRApp: Command line arguments: EcrApp.exe -amt 0.01 -counter 3 -trnsid 100001 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 03:53:36 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100001 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 03:53:36 م ECRApp : Could not find a part of the path 'c:\ecr\100001.txt'. --    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.File.InternalWriteAllText(String path, String contents, Encoding encoding, Boolean checkHost)
+   at System.IO.File.WriteAllText(String path, String contents)
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.‮‪‬⁬‪‏⁯⁬‮‬⁮‪‏‫‪⁬​‪‭⁬⁮‮‭‬⁫‌‮‌‪⁬‍‭⁯‏‎⁮⁭‬‏‎‮(String , String )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 03:55:16 م ECRApp: Command line arguments: -amt 0.02 -counter 3 -trnsid 100003 
+25/05/2026 03:55:16 م ECRApp : Some required parameter not passed --    at ⁯⁭‎⁬⁮⁭‮‭​‪⁪⁮‮‮‎‌‎‍⁮‫‍‮⁭‏⁫⁪‫‍‪‭‏⁯‪⁬‪‌⁪⁮⁪⁯‮.‏⁭‏‌‏‎‎⁫‮‏‫⁪⁮‍‏⁭‬⁯⁪⁬‍‭‫‭⁫‫‏⁮‭⁮⁬‭⁮‍‏‬‌⁯‮⁫‮(String[] )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 03:55:16 م ECRApp : Value cannot be null.
+Parameter name: path --    at System.IO.Directory.CreateDirectory(String path)
+   at ⁯‮‌⁬‍‌‎⁭⁪‫‍⁬⁪‎⁫​⁪⁪⁮‪‪⁭‪⁮⁮‍‌⁮‎⁫‬‫‌‬⁮⁯‪‭⁬‍‮.‪‭‌⁮‭‫‍‌⁪⁬‬⁫⁭⁬⁯‪⁬‍⁬‪‮⁭‏‪‮‬‫‮‏⁭‭‭‭⁮⁭​‬‮‮‮(String )
+25/05/2026 03:56:56 م ECRApp: Command line arguments: -amt 0.02 -counter 3 -trnsid 100003 
+25/05/2026 03:56:56 م ECRApp : Some required parameter not passed --    at ⁯⁭‎⁬⁮⁭‮‭​‪⁪⁮‮‮‎‌‎‍⁮‫‍‮⁭‏⁫⁪‫‍‪‭‏⁯‪⁬‪‌⁪⁮⁪⁯‮.‏⁭‏‌‏‎‎⁫‮‏‫⁪⁮‍‏⁭‬⁯⁪⁬‍‭‫‭⁫‫‏⁮‭⁮⁬‭⁮‍‏‬‌⁯‮⁫‮(String[] )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 03:56:56 م ECRApp : Value cannot be null.
+Parameter name: path --    at System.IO.Directory.CreateDirectory(String path)
+   at ⁯‮‌⁬‍‌‎⁭⁪‫‍⁬⁪‎⁫​⁪⁪⁮‪‪⁭‪⁮⁮‍‌⁮‎⁫‬‫‌‬⁮⁯‪‭⁬‍‮.‪‭‌⁮‭‫‍‌⁪⁬‬⁫⁭⁬⁯‪⁬‍⁬‪‮⁭‏‪‮‬‫‮‏⁭‭‭‭⁮⁭​‬‮‮‮(String )
+25/05/2026 03:57:32 م ECRApp: Command line arguments: -amt 0.02 -counter 3 -trnsid 100003 
+25/05/2026 03:57:32 م ECRApp : Some required parameter not passed --    at ⁯⁭‎⁬⁮⁭‮‭​‪⁪⁮‮‮‎‌‎‍⁮‫‍‮⁭‏⁫⁪‫‍‪‭‏⁯‪⁬‪‌⁪⁮⁪⁯‮.‏⁭‏‌‏‎‎⁫‮‏‫⁪⁮‍‏⁭‬⁯⁪⁬‍‭‫‭⁫‫‏⁮‭⁮⁬‭⁮‍‏‬‌⁯‮⁫‮(String[] )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 03:57:32 م ECRApp : Value cannot be null.
+Parameter name: path --    at System.IO.Directory.CreateDirectory(String path)
+   at ⁯‮‌⁬‍‌‎⁭⁪‫‍⁬⁪‎⁫​⁪⁪⁮‪‪⁭‪⁮⁮‍‌⁮‎⁫‬‫‌‬⁮⁯‪‭⁬‍‮.‪‭‌⁮‭‫‍‌⁪⁬‬⁫⁭⁬⁯‪⁬‍⁬‪‮⁭‏‪‮‬‫‮‏⁭‭‭‭⁮⁭​‬‮‮‮(String )
+25/05/2026 03:57:57 م ECRApp: Command line arguments: -amt 0.02 -counter 3 -trnsid 100003 -dirpath c:\ecr 
+25/05/2026 03:57:57 م ECRApp : Some required parameter not passed --    at ⁯⁭‎⁬⁮⁭‮‭​‪⁪⁮‮‮‎‌‎‍⁮‫‍‮⁭‏⁫⁪‫‍‪‭‏⁯‪⁬‪‌⁪⁮⁪⁯‮.‏⁭‏‌‏‎‎⁫‮‏‫⁪⁮‍‏⁭‬⁯⁪⁬‍‭‫‭⁫‫‏⁮‭⁮⁬‭⁮‍‏‬‌⁯‮⁫‮(String[] )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 03:59:15 م ECRApp: Command line arguments: -amt 0.02 -counter 3 -trnsid 100003 
+25/05/2026 03:59:15 م ECRApp : Some required parameter not passed --    at ⁯⁭‎⁬⁮⁭‮‭​‪⁪⁮‮‮‎‌‎‍⁮‫‍‮⁭‏⁫⁪‫‍‪‭‏⁯‪⁬‪‌⁪⁮⁪⁯‮.‏⁭‏‌‏‎‎⁫‮‏‫⁪⁮‍‏⁭‬⁯⁪⁬‍‭‫‭⁫‫‏⁮‭⁮⁬‭⁮‍‏‬‌⁯‮⁫‮(String[] )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 03:59:15 م ECRApp : Value cannot be null.
+Parameter name: path --    at System.IO.Directory.CreateDirectory(String path)
+   at ⁯‮‌⁬‍‌‎⁭⁪‫‍⁬⁪‎⁫​⁪⁪⁮‪‪⁭‪⁮⁮‍‌⁮‎⁫‬‫‌‬⁮⁯‪‭⁬‍‮.‪‭‌⁮‭‫‍‌⁪⁬‬⁫⁭⁬⁯‪⁬‍⁬‪‮⁭‏‪‮‬‫‮‏⁭‭‭‭⁮⁭​‬‮‮‮(String )
+25/05/2026 03:59:50 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100001 -wait 60 -faction C_R -dirpath c:\ecr1 -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 03:59:50 م ECRApp : Could not find a part of the path 'c:\ecr1\100001.txt'. --    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamWriter.CreateFile(String path, Boolean append, Boolean checkHost)
+   at System.IO.StreamWriter..ctor(String path, Boolean append, Encoding encoding, Int32 bufferSize, Boolean checkHost)
+   at System.IO.File.InternalWriteAllText(String path, String contents, Encoding encoding, Boolean checkHost)
+   at System.IO.File.WriteAllText(String path, String contents)
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.‮‪‬⁬‪‏⁯⁬‮‬⁮‪‏‫‪⁬​‪‭⁬⁮‮‭‬⁫‌‮‌‪⁬‍‭⁯‏‎⁮⁭‬‏‎‮(String , String )
+   at ‬‭‮‍‬⁫​⁪‌​‮⁯‫‎‮​⁭‪‮⁮‮‫⁮⁭‭​‬‫⁬⁫‍‬⁭⁭‭⁯‫‫⁪‭‮.⁫‬‫‬‍‏‏⁮‫⁯‍⁪‬⁭‫‬​‬‏‭​‎‌‍⁬⁭‍‏‬​‭⁫‏​⁭‍​⁪‏‬‮(String[] )
+25/05/2026 04:04:25 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100002 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 04:04:25 م ECRApp: Connecting to Alhamrani terminal v1 ...
+25/05/2026 04:05:51 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100003 -wait 60 -faction C_R -dirpath c:\ecr1 -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 04:05:51 م ECRApp: Connecting to Alhamrani terminal v1 ...
+25/05/2026 04:06:58 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100003 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 04:06:58 م ECRApp: Connecting to Alhamrani terminal v1 ...

@@ -1,0 +1,891 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<StiSerializer version="1.02" type="Net" application="StiReport">
+  <Dictionary Ref="1" type="Dictionary" isKey="true">
+    <BusinessObjects isList="true" count="0" />
+    <Databases isList="true" count="1">
+      <bill Ref="2" type="Stimulsoft.Report.Dictionary.StiJsonDatabase" isKey="true">
+        <Alias>bill</Alias>
+        <Key />
+        <Name>bill</Name>
+        <PathData />
+      </bill>
+    </Databases>
+    <DataSources isList="true" count="8">
+      <BillDetailModifiers Ref="3" type="DataTableSource" isKey="true">
+        <Alias>BillDetailModifiers</Alias>
+        <Columns isList="true" count="30">
+          <value>docDDsc,System.String</value>
+          <value>docDUid,System.String</value>
+          <value>itm_dscnt_amt_dtl_tax,System.Decimal</value>
+          <value>itm_dscnt_amt_mst,System.Decimal</value>
+          <value>itm_free_qty,System.Decimal</value>
+          <value>itm_point_amt,System.Decimal</value>
+          <value>itm_point_cnt,System.Decimal</value>
+          <value>itm_price_tax,System.Decimal</value>
+          <value>itmAmtBeforeTax,System.Decimal</value>
+          <value>itmBarcode,System.String</value>
+          <value>itmCode,System.String</value>
+          <value>itmDscntAmt,System.Decimal</value>
+          <value>itmDscntAmtDtl,System.Decimal</value>
+          <value>itmDscntPrcntDtl,System.Decimal</value>
+          <value>itmGrossAmt,System.Decimal</value>
+          <value>itmNetAmt,System.Decimal</value>
+          <value>itmNmAr,System.String</value>
+          <value>itmNmEn,System.String</value>
+          <value>itmOptionsAmt,System.Decimal</value>
+          <value>itmOptionsTaxAmt,System.Decimal</value>
+          <value>itmPrice,System.Decimal</value>
+          <value>itmQty,System.Decimal</value>
+          <value>itmTaxAmt,System.Decimal</value>
+          <value>itmTaxPrcnt,System.Decimal</value>
+          <value>itmTotalTaxAmt,System.Decimal</value>
+          <value>muntCode,System.String</value>
+          <value>parentDocDUid,System.String</value>
+          <value>prepDeptNm,System.String</value>
+          <value>printToKitchenFlg,System.Boolean</value>
+          <value>rcrdNo,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>c3370249605b4143ae551c19259a43af</Key>
+        <Name>BillDetailModifiers</Name>
+        <NameInSource>bill.BillDetailModifiers</NameInSource>
+      </BillDetailModifiers>
+      <BillDetails Ref="4" type="DataTableSource" isKey="true">
+        <Alias>BillDetails</Alias>
+        <Columns isList="true" count="30">
+          <value>docDDsc,System.String</value>
+          <value>docDUid,System.String</value>
+          <value>docSrl,System.String</value>
+          <value>itm_dscnt_amt_dtl_tax,System.Decimal</value>
+          <value>itm_dscnt_amt_mst,System.Decimal</value>
+          <value>itm_free_qty,System.Decimal</value>
+          <value>itm_point_amt,System.Decimal</value>
+          <value>itm_point_cnt,System.Decimal</value>
+          <value>itm_price_tax,System.Decimal</value>
+          <value>itmAmtBeforeTax,System.Decimal</value>
+          <value>itmBarcode,System.String</value>
+          <value>itmCode,System.String</value>
+          <value>itmDscntAmt,System.Decimal</value>
+          <value>itmDscntAmtDtl,System.Decimal</value>
+          <value>itmDscntPrcntDtl,System.Decimal</value>
+          <value>itmGrossAmt,System.Decimal</value>
+          <value>itmNetAmt,System.Decimal</value>
+          <value>itmNmAr,System.String</value>
+          <value>itmNmEn,System.String</value>
+          <value>itmOptionsAmt,System.Decimal</value>
+          <value>itmOptionsTaxAmt,System.Decimal</value>
+          <value>itmPrice,System.Decimal</value>
+          <value>itmQty,System.Decimal</value>
+          <value>itmTaxAmt,System.Decimal</value>
+          <value>itmTaxPrcnt,System.Decimal</value>
+          <value>itmTotalTaxAmt,System.Decimal</value>
+          <value>muntCode,System.String</value>
+          <value>prepDeptNm,System.String</value>
+          <value>printToKitchenFlg,System.Boolean</value>
+          <value>rcrdNo,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>53645fe2dea545e8b673fbe86b6044b3</Key>
+        <Name>BillDetails</Name>
+        <NameInSource>bill.BillDetails</NameInSource>
+      </BillDetails>
+      <BillMaster Ref="5" type="DataTableSource" isKey="true">
+        <Alias>BillMaster</Alias>
+        <Columns isList="true" count="70">
+          <value>captainNm,System.String</value>
+          <value>cashierNm,System.String</value>
+          <value>cnclFlg,System.Boolean</value>
+          <value>crtDate,System.String</value>
+          <value>crtUsrNm,System.String</value>
+          <value>cstmrAddrss,System.String</value>
+          <value>cstmrCode,System.String</value>
+          <value>cstmrMobileNo,System.String</value>
+          <value>cstmrNm,System.String</value>
+          <value>cstmrTaxNo,System.String</value>
+          <value>curCode,System.String</value>
+          <value>curRate,System.Decimal</value>
+          <value>deliveryAddrssDsc,System.String</value>
+          <value>deliveryApartmentNo,System.String</value>
+          <value>deliveryBuildingNo,System.String</value>
+          <value>deliveryCity,System.String</value>
+          <value>deliveryDistrict,System.String</value>
+          <value>deliveryFloorNo,System.String</value>
+          <value>deliveryMobileNo,System.String</value>
+          <value>deliveryStreet,System.String</value>
+          <value>docAmt,System.Decimal</value>
+          <value>docBarCode,System.String</value>
+          <value>docDate,System.String</value>
+          <value>docDateTime,System.DateTime</value>
+          <value>docDsc,System.String</value>
+          <value>docNo,System.Decimal</value>
+          <value>docNoSrl,System.String</value>
+          <value>docQr,System.String</value>
+          <value>docSrl,System.String</value>
+          <value>docTime,System.String</value>
+          <value>docUid,System.String</value>
+          <value>drvrCode,System.String</value>
+          <value>drvrMobileNo,System.String</value>
+          <value>drvrNm,System.String</value>
+          <value>dscntAmt,System.Decimal</value>
+          <value>dscntAmtDtl,System.Decimal</value>
+          <value>dscntAmtMst,System.Decimal</value>
+          <value>dscntPrcntMst,System.Decimal</value>
+          <value>eInvoiceQr,System.String</value>
+          <value>hallNm,System.String</value>
+          <value>netAmt,System.Decimal</value>
+          <value>ordrTypCode,System.String</value>
+          <value>ordrTypTypNmAr,System.String</value>
+          <value>ordrTypTypNmEn,System.String</value>
+          <value>othrAmt,System.Decimal</value>
+          <value>outletNo,System.Decimal</value>
+          <value>paidAmt,System.Decimal</value>
+          <value>point_amt,System.Decimal</value>
+          <value>point_blnc_amt_ontm,System.Decimal</value>
+          <value>PosNm,System.String</value>
+          <value>posNo,System.Decimal</value>
+          <value>prntCnt,System.Decimal</value>
+          <value>pstFlg,System.Boolean</value>
+          <value>qrImageBase64,System.String</value>
+          <value>rcvdNm,System.String</value>
+          <value>rmnAmt,System.Decimal</value>
+          <value>sessionNo,System.Decimal</value>
+          <value>stkRate,System.Decimal</value>
+          <value>stndbyFlg,System.Boolean</value>
+          <value>tableNm,System.String</value>
+          <value>taxAmt,System.Decimal</value>
+          <value>taxOthrAmt,System.Decimal</value>
+          <value>updCnt,System.Decimal</value>
+          <value>updDate,System.String</value>
+          <value>updUsrNm,System.String</value>
+          <value>waiterNm,System.String</value>
+          <value>welcomeMsgAr,System.String</value>
+          <value>welcomeMsgEn,System.String</value>
+          <value>whCode,System.String</value>
+          <value>whNm,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>d5b214ed42f34db897f0c989d46158b6</Key>
+        <Name>BillMaster</Name>
+        <NameInSource>bill.BillMaster</NameInSource>
+      </BillMaster>
+      <BillPayments Ref="6" type="DataTableSource" isKey="true">
+        <Alias>BillPayments</Alias>
+        <Columns isList="true" count="12">
+          <value>acCodeDtlCombo,System.String</value>
+          <value>acDtlTypDrpdwn,System.String</value>
+          <value>docDDsc,System.String</value>
+          <value>docSrl,System.String</value>
+          <value>pymntAmt,System.Decimal</value>
+          <value>pymntMthdNo,System.Decimal</value>
+          <value>pymntMthdNoCombo,System.String</value>
+          <value>pymntTyp,System.Decimal</value>
+          <value>pymntTypNm,System.String</value>
+          <value>rcrdNo,System.Decimal</value>
+          <value>rcvdAmt,System.Decimal</value>
+          <value>trmnlNo,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>43c7b2666bff470580f336d36979d33e</Key>
+        <Name>BillPayments</Name>
+        <NameInSource>bill.BillPayments</NameInSource>
+      </BillPayments>
+      <BillSummary Ref="7" type="DataTableSource" isKey="true">
+        <Alias>BillSummary</Alias>
+        <Columns isList="true" count="22">
+          <value>docAmt,System.Decimal</value>
+          <value>docSrl,System.String</value>
+          <value>dscntAmt,System.Decimal</value>
+          <value>dscntAmtDtl,System.Decimal</value>
+          <value>dscntAmtMst,System.Decimal</value>
+          <value>dscntAmtMstTax,System.Decimal</value>
+          <value>dscntPrcntMst,System.Decimal</value>
+          <value>itemsQty,System.Decimal</value>
+          <value>itmCount,System.Decimal</value>
+          <value>itmOptionCount,System.Decimal</value>
+          <value>netAmt,System.Decimal</value>
+          <value>netAmtTxtAr,System.String</value>
+          <value>netAmtTxtEn,System.String</value>
+          <value>othrAmt,System.Decimal</value>
+          <value>paidAmt,System.Decimal</value>
+          <value>PymntCount,System.Decimal</value>
+          <value>rmnAmt,System.Decimal</value>
+          <value>roundingAmt,System.Decimal</value>
+          <value>taxableAmt,System.Decimal</value>
+          <value>taxAmt,System.Decimal</value>
+          <value>taxNm,System.String</value>
+          <value>taxOthrAmt,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>ab9277d6b3a14b6fa72abb231ce86001</Key>
+        <Name>BillSummary</Name>
+        <NameInSource>bill.BillSummary</NameInSource>
+      </BillSummary>
+      <BillTaxes Ref="8" type="DataTableSource" isKey="true">
+        <Alias>BillTaxes</Alias>
+        <Columns isList="true" count="9">
+          <value>displayOrder,System.Decimal</value>
+          <value>docSrl,System.String</value>
+          <value>taxableAmt,System.Decimal</value>
+          <value>taxAmt,System.Decimal</value>
+          <value>taxCode,System.String</value>
+          <value>taxCtgryNo,System.Decimal</value>
+          <value>taxNmAr,System.String</value>
+          <value>taxNmEn,System.String</value>
+          <value>taxPrcnt,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>aa47f35a62d04efca1a913f3437e7945</Key>
+        <Name>BillTaxes</Name>
+        <NameInSource>bill.BillTaxes</NameInSource>
+      </BillTaxes>
+      <BranchInfo Ref="9" type="DataTableSource" isKey="true">
+        <Alias>BranchInfo</Alias>
+        <Columns isList="true" count="23">
+          <value>cmmrcl_code,System.String</value>
+          <value>cmpnyNmAr,System.String</value>
+          <value>cmpnyNmEn,System.String</value>
+          <value>district,System.String</value>
+          <value>door_no,System.String</value>
+          <value>email,System.String</value>
+          <value>house_no,System.String</value>
+          <value>logoBase64,System.String</value>
+          <value>logoPath,System.String</value>
+          <value>logoTyp,System.String</value>
+          <value>mobileNo,System.String</value>
+          <value>notes,System.String</value>
+          <value>outlet_f_nm,System.String</value>
+          <value>outlet_l_nm,System.String</value>
+          <value>outlet_no,System.Decimal</value>
+          <value>phoneNo,System.String</value>
+          <value>shrt_addrs,System.String</value>
+          <value>street,System.String</value>
+          <value>tax_auth_code,System.String</value>
+          <value>tax_code,System.String</value>
+          <value>untNmAr,System.String</value>
+          <value>untNmEn,System.String</value>
+          <value>untNo,System.Decimal</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>b3f727c2dd824bd48412d41d8683b8ba</Key>
+        <Name>BranchInfo</Name>
+        <NameInSource>bill.BranchInfo</NameInSource>
+      </BranchInfo>
+      <ReportFooter Ref="10" type="DataTableSource" isKey="true">
+        <Alias>ReportFooter</Alias>
+        <Columns isList="true" count="10">
+          <value>docSrl,System.String</value>
+          <value>footerLine1Ar,System.String</value>
+          <value>footerLine1En,System.String</value>
+          <value>footerLine2Ar,System.String</value>
+          <value>footerLine2En,System.String</value>
+          <value>footerLine3Ar,System.String</value>
+          <value>footerLine3En,System.String</value>
+          <value>instagram,System.String</value>
+          <value>reportVersion,System.String</value>
+          <value>website,System.String</value>
+        </Columns>
+        <Dictionary isRef="1" />
+        <Key>80df4e45e07f43b0871e707059a55b0b</Key>
+        <Name>ReportFooter</Name>
+        <NameInSource>bill.ReportFooter</NameInSource>
+      </ReportFooter>
+    </DataSources>
+    <Relations isList="true" count="1">
+      <Name Ref="11" type="DataRelation" isKey="true">
+        <Alias>Name</Alias>
+        <ChildColumns isList="true" count="1">
+          <value>parentDocDUid</value>
+        </ChildColumns>
+        <ChildSource isRef="3" />
+        <Dictionary isRef="1" />
+        <Name>Name</Name>
+        <NameInSource>Relation</NameInSource>
+        <ParentColumns isList="true" count="1">
+          <value>docDUid</value>
+        </ParentColumns>
+        <ParentSource isRef="4" />
+      </Name>
+    </Relations>
+    <Report isRef="0" />
+    <Resources isList="true" count="0" />
+    <Variables isList="true" count="1">
+      <value>,lang,lang,,System.String,,False,False,False,False</value>
+    </Variables>
+  </Dictionary>
+  <EngineVersion>EngineV2</EngineVersion>
+  <GlobalizationStrings isList="true" count="0" />
+  <Key>1b8eecc7dd9d451ba4093828f6376f2f</Key>
+  <MetaTags isList="true" count="0" />
+  <Pages isList="true" count="1">
+    <Page1 Ref="12" type="Page" isKey="true">
+      <Border>None;Black;2;Solid;False;4;Black</Border>
+      <Brush>Transparent</Brush>
+      <Components isList="true" count="9">
+        <GroupHeaderBand1 Ref="13" type="GroupHeaderBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,0.4,7.4,2.6</ClientRectangle>
+          <Components isList="true" count="13">
+            <Text10 Ref="14" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.6,0,1.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,16,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text10</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.docNo}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text10>
+            <Text11 Ref="15" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.4,2,3,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text11</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.docTime}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextFormat Ref="16" type="TimeFormat" isKey="true" />
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text11>
+            <Text14 Ref="17" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5,0.8,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,14,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text14</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.tableNm}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>DataColumn</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text14>
+            <Text15 Ref="18" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.4,1.4,2.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text15</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.crtUsrNm}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text15>
+            <Text16 Ref="19" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.6,0,1,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,16</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text16</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>#</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text16>
+            <Text19 Ref="20" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,1.4,1,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text19</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>User:</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text19>
+            <Text20 Ref="21" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>3.6,0,3.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,14,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text20</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.ordrTypTypNmAr}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text20>
+            <Text21 Ref="22" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.4,0.8,2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,14,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text21</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.hallNm}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text21>
+            <Text5 Ref="23" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5.2,1.4,2.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text5</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>{BillMaster.waiterNm}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text5>
+            <Text6 Ref="24" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4,1.4,1.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text6</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>Waiter:</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text6>
+            <Text7 Ref="25" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4,0.8,1,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text7</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>Table:</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text7>
+            <Text8 Ref="26" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.8,1,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text8</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>Hall:</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text8>
+            <Text9 Ref="27" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,2,1.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,9</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text9</Name>
+              <Page isRef="12" />
+              <Parent isRef="13" />
+              <Text>Order Time:</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text9>
+          </Components>
+          <Condition>{BillMaster.docSrl}</Condition>
+          <Conditions isList="true" count="0" />
+          <Name>GroupHeaderBand1</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+        </GroupHeaderBand1>
+        <GroupHeaderBand2 Ref="28" type="GroupHeaderBand" isKey="true">
+          <Border>All;Black;1;Solid;False;4;Black</Border>
+          <Brush>[219:229:241]</Brush>
+          <ClientRectangle>0,3.8,7.4,0.6</ClientRectangle>
+          <Components isList="true" count="3">
+            <Text27 Ref="29" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6,0,1.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text27</Name>
+              <Page isRef="12" />
+              <Parent isRef="28" />
+              <Text>Total</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text27>
+            <Text3 Ref="30" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text3</Name>
+              <Page isRef="12" />
+              <Parent isRef="28" />
+              <Text>Quantity</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text3>
+            <Text4 Ref="31" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>2.2,0,3.8,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text4</Name>
+              <Page isRef="12" />
+              <Parent isRef="28" />
+              <Text>Name</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text4>
+          </Components>
+          <Condition>{BillMaster.docSrl}</Condition>
+          <Conditions isList="true" count="0" />
+          <Name>GroupHeaderBand2</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+        </GroupHeaderBand2>
+        <DataBand2 Ref="32" type="DataBand" isKey="true">
+          <Border>Top;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,5.2,7.4,0.8</ClientRectangle>
+          <Components isList="true" count="4">
+            <Text28 Ref="33" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <CanGrow>True</CanGrow>
+              <ClientRectangle>1.4,0.2,3.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text28</Name>
+              <Page isRef="12" />
+              <Parent isRef="32" />
+              <Text>{BillDetails.itmNmAr}</Text>
+              <TextBrush>Black</TextBrush>
+              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text28>
+            <Text29 Ref="34" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>4.6,0.2,1.4,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,12,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text29</Name>
+              <Page isRef="12" />
+              <Parent isRef="32" />
+              <Text>{BillDetails.muntCode}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text29>
+            <Text30 Ref="35" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.2,0.2,1.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,13,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text30</Name>
+              <Page isRef="12" />
+              <Parent isRef="32" />
+              <Text>{BillDetails.itmQty}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text30>
+            <Text34 Ref="36" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>6,0.2,1.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,11,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text34</Name>
+              <Page isRef="12" />
+              <Parent isRef="32" />
+              <Text>{BillDetails.itmNetAmt}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text34>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName isNull="true" />
+          <DataSourceName>BillDetails</DataSourceName>
+          <Filters isList="true" count="0" />
+          <Name>DataBand2</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+          <PrintIfDetailEmpty>True</PrintIfDetailEmpty>
+          <Sort isList="true" count="0" />
+        </DataBand2>
+        <GroupHeaderBand3 Ref="37" type="GroupHeaderBand" isKey="true">
+          <Border>None;Black;1;Dash;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,6.8,7.4,0</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Condition>{BillDetails.docDUid}</Condition>
+          <Conditions isList="true" count="0" />
+          <Name>GroupHeaderBand3</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+        </GroupHeaderBand3>
+        <DataBand3 Ref="38" type="DataBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <BusinessObjectGuid isNull="true" />
+          <ClientRectangle>0,7.6,7.4,0.6</ClientRectangle>
+          <Components isList="true" count="3">
+            <Text22 Ref="39" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.4,0,2.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text22</Name>
+              <Page isRef="12" />
+              <Parent isRef="38" />
+              <Text>{BillDetailModifiers.itmNmAr}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text22>
+            <Text35 Ref="40" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.4,0,0.8,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text35</Name>
+              <Page isRef="12" />
+              <Parent isRef="38" />
+              <Text>{BillDetailModifiers.itmQty}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text35>
+            <Text36 Ref="41" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>5,0,1.6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Right</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text36</Name>
+              <Page isRef="12" />
+              <Parent isRef="38" />
+              <Text>{BillDetailModifiers.itm_price_tax}</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text36>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <DataRelationName>Relation</DataRelationName>
+          <DataSourceName>BillDetailModifiers</DataSourceName>
+          <Filters isList="true" count="0" />
+          <MasterComponent isRef="32" />
+          <Name>DataBand3</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+          <Sort isList="true" count="0" />
+        </DataBand3>
+        <GroupFooterBand1 Ref="42" type="GroupFooterBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,9,7.4,0.4</ClientRectangle>
+          <Components isList="true" count="0" />
+          <Conditions isList="true" count="0" />
+          <Name>GroupFooterBand1</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+        </GroupFooterBand1>
+        <ChildBand1 Ref="43" type="ChildBand" isKey="true">
+          <Border>Bottom;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <CanShrink>True</CanShrink>
+          <ClientRectangle>0,10.2,7.4,0.6</ClientRectangle>
+          <Components isList="true" count="2">
+            <Text37 Ref="44" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>1.4,0,6,0.6</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,10,Bold</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text37</Name>
+              <Page isRef="12" />
+              <Parent isRef="43" />
+              <Text>{BillDetails.docDDsc}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text37>
+            <Text39 Ref="45" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0,0,1.2,0.6</ClientRectangle>
+              <Conditions isList="true" count="1">
+                <value>_x007B_BillDetails.docDDsc_x0020__x0021__x003D__x0022__x0022__x007D_,Red,Transparent,Arial_x002C_8,True,False,,,None</value>
+              </Conditions>
+              <Enabled>False</Enabled>
+              <Font>Arial,10,Bold</Font>
+              <HorAlignment>Center</HorAlignment>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text39</Name>
+              <Page isRef="12" />
+              <Parent isRef="43" />
+              <Text>Notes</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text39>
+          </Components>
+          <Conditions isList="true" count="1">
+            <value>_x007B_BillDetails.docDDsc_x0020__x003D__x003D__x0020__x0022__x0022__x007D_,Red,Transparent,Arial_x002C_8,False,False,,,None</value>
+          </Conditions>
+          <Name>ChildBand1</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+        </ChildBand1>
+        <GroupFooterBand3 Ref="46" type="GroupFooterBand" isKey="true">
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,11.6,7.4,0.6</ClientRectangle>
+          <Components isList="true" count="1">
+            <HorizontalLinePrimitive2 Ref="47" type="HorizontalLinePrimitive" isKey="true">
+              <ClientRectangle>0,0.6,7.4,0.0254</ClientRectangle>
+              <Color>Black</Color>
+              <Conditions isList="true" count="0" />
+              <EndCap Ref="48" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </EndCap>
+              <Name>HorizontalLinePrimitive2</Name>
+              <Page isRef="12" />
+              <Parent isRef="46" />
+              <StartCap Ref="49" type="Cap" isKey="true">
+                <Color>Black</Color>
+              </StartCap>
+            </HorizontalLinePrimitive2>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Name>GroupFooterBand3</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+        </GroupFooterBand3>
+        <DataBand1 Ref="50" type="DataBand" isKey="true">
+          <Border>Top;Black;1;Solid;False;4;Black</Border>
+          <Brush>Transparent</Brush>
+          <ClientRectangle>0,13,7.4,0.8</ClientRectangle>
+          <Components isList="true" count="2">
+            <Text1 Ref="51" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>2.6,0.2,3,0.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Italic</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text1</Name>
+              <Page isRef="12" />
+              <Parent isRef="50" />
+              <Text>{Time}</Text>
+              <TextBrush>Black</TextBrush>
+              <VertAlignment>Center</VertAlignment>
+            </Text1>
+            <Text2 Ref="52" type="Text" isKey="true">
+              <Brush>Transparent</Brush>
+              <ClientRectangle>0.4,0.2,1.6,0.4</ClientRectangle>
+              <Conditions isList="true" count="0" />
+              <Font>Arial,8,Italic</Font>
+              <Margins>0,0,0,0</Margins>
+              <Name>Text2</Name>
+              <Page isRef="12" />
+              <Parent isRef="50" />
+              <Text>printed at</Text>
+              <TextBrush>Black</TextBrush>
+              <Type>Expression</Type>
+              <VertAlignment>Center</VertAlignment>
+            </Text2>
+          </Components>
+          <Conditions isList="true" count="0" />
+          <Filters isList="true" count="0" />
+          <Name>DataBand1</Name>
+          <Page isRef="12" />
+          <Parent isRef="12" />
+          <Sort isList="true" count="0" />
+        </DataBand1>
+      </Components>
+      <Conditions isList="true" count="0" />
+      <Guid>2c8f4d9333484d5fb6ee1bc5da9322da</Guid>
+      <Margins>0.3,0.3,0.1,0.1</Margins>
+      <Name>Page1</Name>
+      <PageHeight>40</PageHeight>
+      <PageWidth>8</PageWidth>
+      <Report isRef="0" />
+    </Page1>
+  </Pages>
+  <ReferencedAssemblies isList="true" count="8">
+    <value>System.Dll</value>
+    <value>System.Drawing.Dll</value>
+    <value>System.Windows.Forms.Dll</value>
+    <value>System.Data.Dll</value>
+    <value>System.Xml.Dll</value>
+    <value>Stimulsoft.Controls.Dll</value>
+    <value>Stimulsoft.Base.Dll</value>
+    <value>Stimulsoft.Report.Dll</value>
+  </ReferencedAssemblies>
+  <ReportAlias>Report</ReportAlias>
+  <ReportChanged>7/19/2026 5:29:23 PM</ReportChanged>
+  <ReportCreated>5/10/2026 10:57:54 AM</ReportCreated>
+  <ReportFile>D:\POS Service Code\SaaSLocalBridge-master\StaticFiles\Reports\KOT.mrt</ReportFile>
+  <ReportGuid>4a122c693abc4306871ee77c693170d9</ReportGuid>
+  <ReportName>Report</ReportName>
+  <ReportUnit>Centimeters</ReportUnit>
+  <ReportVersion>2020.2.1.0</ReportVersion>
+  <Script>using System;
+using System.Drawing;
+using System.Windows.Forms;
+using System.Data;
+using Stimulsoft.Controls;
+using Stimulsoft.Base.Drawing;
+using Stimulsoft.Report;
+using Stimulsoft.Report.Dialogs;
+using Stimulsoft.Report.Components;
+
+namespace Reports
+{
+    public class Report : Stimulsoft.Report.StiReport
+    {
+        public Report()        {
+            this.InitializeComponent();
+        }
+
+        #region StiReport Designer generated code - do not modify
+		#endregion StiReport Designer generated code - do not modify
+    }
+}
+</Script>
+  <ScriptLanguage>CSharp</ScriptLanguage>
+  <Styles isList="true" count="0" />
+</StiSerializer>

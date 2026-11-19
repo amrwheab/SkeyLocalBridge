@@ -1,0 +1,1 @@
+EcrApp.exe -amt 0.01 -counter 3 -trnsid 100001  -wait 60  -faction C_R -dirpath "c:\ecr" -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15

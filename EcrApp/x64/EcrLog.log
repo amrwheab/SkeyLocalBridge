@@ -1,0 +1,26 @@
+25/05/2026 04:15:37 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100001 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 04:15:37 م ECRApp: Connecting to Alhamrani terminal v2 ...
+25/05/2026 04:15:38 م ECRApp : Array cannot be null.
+Parameter name: bytes --    at System.Text.Encoding.GetString(Byte[] bytes)
+   at ECRLib.Implementation.ECRv2.‬⁬‏⁫⁪⁪‭​‌⁭‭‮‬‎‮​⁬‭⁫⁬⁫‍‮⁭⁮⁯‮‫‎‮‎‎‭‌‫​‪⁫‪⁫‮(String )
+   at ECRLib.Implementation.ECRv2..ctor(String )
+   at ‌​‍‪⁮‬‪‌⁫⁫‏⁫⁯⁪​⁯⁪⁮‍‪⁭​⁬‫‌⁯⁪⁬⁬⁯‪‏‮‏‪‏‬‮‏‫‮.‮‪⁪⁯⁪⁬‫‬⁪​⁭⁮⁯‪‬⁬⁪‮⁫‬‮⁫⁯⁯‫‍⁭‍⁪‮⁬‍‬‫‫⁭⁫‪‬⁬‮(String )
+   at ‌​‍‪⁮‬‪‌⁫⁫‏⁫⁯⁪​⁯⁪⁮‍‪⁭​⁬‫‌⁯⁪⁬⁬⁯‪‏‮‏‪‏‬‮‏‫‮.⁭⁯⁭​⁫‭‌‪⁬‏⁯⁮⁮‏⁯‭‬⁬⁯‎‏‪‎‮‪‍⁯⁮‬‏⁯‭​‮​‮‌‪⁪‮‮(String[] )
+25/05/2026 04:16:47 م ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 100004 -wait 60 -faction C_R -dirpath c:\ecr -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+25/05/2026 04:16:47 م ECRApp: Connecting to Alhamrani terminal v2 ...
+25/05/2026 04:16:47 م ECRApp : Array cannot be null.
+Parameter name: bytes --    at System.Text.Encoding.GetString(Byte[] bytes)
+   at ECRLib.Implementation.ECRv2.‬⁬‏⁫⁪⁪‭​‌⁭‭‮‬‎‮​⁬‭⁫⁬⁫‍‮⁭⁮⁯‮‫‎‮‎‎‭‌‫​‪⁫‪⁫‮(String )
+   at ECRLib.Implementation.ECRv2..ctor(String )
+   at ‌​‍‪⁮‬‪‌⁫⁫‏⁫⁯⁪​⁯⁪⁮‍‪⁭​⁬‫‌⁯⁪⁬⁬⁯‪‏‮‏‪‏‬‮‏‫‮.‮‪⁪⁯⁪⁬‫‬⁪​⁭⁮⁯‪‬⁬⁪‮⁫‬‮⁫⁯⁯‫‍⁭‍⁪‮⁬‍‬‫‫⁭⁫‪‬⁬‮(String )
+   at ‌​‍‪⁮‬‪‌⁫⁫‏⁫⁯⁪​⁯⁪⁮‍‪⁭​⁬‫‌⁯⁪⁬⁬⁯‪‏‮‏‪‏‬‮‏‫‮.⁭⁯⁭​⁫‭‌‪⁬‏⁯⁮⁮‏⁯‭‬⁬⁯‎‏‪‎‮‪‍⁯⁮‬‏⁯‭​‮​‮‌‪⁪‮‮(String[] )
+04/06/2026 04:28:38 م ECRApp: Command line arguments: 
+04/06/2026 04:28:49 م ECRApp: Command line arguments: 
+6/10/2026 10:49:33 AM ECRApp: Command line arguments: -amt 0.01 -counter 3 -trnsid 87878787866 -wait 5 -faction C_R -dirpath D:\POSService\EcrApp\x64\Invoices -ip 192.168.1.50 -port 6100 -srvc_prvdr alhamrani -comPort 5 -terminalId terminaID -currencyCode 886 -tillerUserName tillerUserName -tillerFullName fullName -merchantId MID -stationName StName -allowedPayments 4 -typeOfPayment 4 -allowedInput 0 -bankBkmId 15 
+6/10/2026 10:49:33 AM ECRApp: Connecting to Alhamrani terminal v2 ...
+6/10/2026 10:49:34 AM ECRApp : Array cannot be null.
+Parameter name: bytes --    at System.Text.Encoding.GetString(Byte[] bytes)
+   at ECRLib.Implementation.ECRv2.‬⁬‏⁫⁪⁪‭​‌⁭‭‮‬‎‮​⁬‭⁫⁬⁫‍‮⁭⁮⁯‮‫‎‮‎‎‭‌‫​‪⁫‪⁫‮(String )
+   at ECRLib.Implementation.ECRv2..ctor(String )
+   at ‌​‍‪⁮‬‪‌⁫⁫‏⁫⁯⁪​⁯⁪⁮‍‪⁭​⁬‫‌⁯⁪⁬⁬⁯‪‏‮‏‪‏‬‮‏‫‮.‮‪⁪⁯⁪⁬‫‬⁪​⁭⁮⁯‪‬⁬⁪‮⁫‬‮⁫⁯⁯‫‍⁭‍⁪‮⁬‍‬‫‫⁭⁫‪‬⁬‮(String )
+   at ‌​‍‪⁮‬‪‌⁫⁫‏⁫⁯⁪​⁯⁪⁮‍‪⁭​⁬‫‌⁯⁪⁬⁬⁯‪‏‮‏‪‏‬‮‏‫‮.⁭⁯⁭​⁫‭‌‪⁬‏⁯⁮⁮‏⁯‭‬⁬⁯‎‏‪‎‮‪‍⁯⁮‬‏⁯‭​‮​‮‌‪⁪‮‮(String[] )
