@@ -40874,7 +40874,6 @@ py2NmC/L72uyTdnr8Kt662aTfmN6qyduvM9X03vdvXTTp2tc/9k=</ImageBytes>
           <Sort isList="true" count="0" />
         </DataBand5>
         <DataBand10 Ref="98" type="DataBand" isKey="true">
-          <BeforePrintEvent>DataBand6.Enabled = !string.IsNullOrWhiteSpace(BillMaster.eInvoiceQr);</BeforePrintEvent>
           <Brush>Transparent</Brush>
           <BusinessObjectGuid isNull="true" />
           <ClientRectangle>0,32,7.8,2.2</ClientRectangle>
@@ -40903,7 +40902,6 @@ py2NmC/L72uyTdnr8Kt662aTfmN6qyduvM9X03vdvXTTp2tc/9k=</ImageBytes>
           <Sort isList="true" count="0" />
         </DataBand10>
         <DataBand6 Ref="101" type="DataBand" isKey="true">
-          <BeforePrintEvent>DataBand6.Enabled = !string.IsNullOrWhiteSpace(BillMaster.eInvoiceQr);</BeforePrintEvent>
           <Brush>Transparent</Brush>
           <BusinessObjectGuid isNull="true" />
           <ClientRectangle>0,35,7.8,2.8</ClientRectangle>
@@ -40927,7 +40925,6 @@ py2NmC/L72uyTdnr8Kt662aTfmN6qyduvM9X03vdvXTTp2tc/9k=</ImageBytes>
           <Conditions isList="true" count="0" />
           <DataRelationName isNull="true" />
           <DataSourceName>BillMaster</DataSourceName>
-          <Enabled>False</Enabled>
           <Filters isList="true" count="0" />
           <Name>DataBand6</Name>
           <Page isRef="12" />

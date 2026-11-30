@@ -95,7 +95,7 @@
         <DataBandInvoice Ref="8" type="DataBand" isKey="true">
           <Brush>Transparent</Brush>
           <BusinessObjectGuid isNull="true" />
-          <ClientRectangle>0,1.05,7.7,1.15</ClientRectangle>
+          <ClientRectangle>0,1.05,7.7,1.95</ClientRectangle>
           <Components isList="true" count="10">
             <TxtInvNoLbl Ref="9" type="Text" isKey="true">
               <Brush>Transparent</Brush>
@@ -219,19 +219,21 @@
               <TextBrush>Black</TextBrush>
               <VertAlignment>Center</VertAlignment>
             </TxtGrand>
-            <TxtQr Ref="18" type="Text" isKey="true">
-              <Brush>Transparent</Brush>
-              <CanGrow>True</CanGrow>
-              <ClientRectangle>0,0.78,4.2,0.55</ClientRectangle>
+            <TxtQr Ref="18" type="Stimulsoft.Report.BarCodes.StiBarCode" isKey="true">
+              <AutoScale>True</AutoScale>
+              <BackColor>Transparent</BackColor>
+              <BarCodeType Ref="40" type="Stimulsoft.Report.BarCodes.StiQRCodeBarCodeType" isKey="true" />
+              <ClientRectangle>0,0.78,1.1,1.1</ClientRectangle>
+              <Code>{Invoice.QrText}</Code>
               <Conditions isList="true" count="0" />
-              <Font>Arial,7</Font>
-              <Margins>0,0,0,0</Margins>
+              <Font>Arial,8,Bold,Pixel</Font>
+              <ForeColor>Black</ForeColor>
+              <HorAlignment>Center</HorAlignment>
               <Name>TxtQr</Name>
               <Page isRef="5" />
               <Parent isRef="8" />
-              <Text>{Invoice.QrText}</Text>
-              <TextBrush>Black</TextBrush>
-              <TextOptions>,,,,WordWrap=True,A=0</TextOptions>
+              <ShowLabelText>False</ShowLabelText>
+              <VertAlignment>Center</VertAlignment>
             </TxtQr>
           </Components>
           <Conditions isList="true" count="0" />
